@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kashef - Full-stack developer, software engineering student, Sweden">
+<title>Kashef - Full-stack developer</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="0.55" stop-color="#3730a3"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/></pattern>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}.mono{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+.float1{animation:fl 9s ease-in-out infinite}.float2{animation:fl 12s ease-in-out infinite reverse}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.caret{animation:blink 1s steps(1) infinite}@keyframes clip0{0%{transform:translateX(-232px);animation-timing-function:steps(11,end)}9%{transform:translateX(0)}21%{transform:translateX(0);animation-timing-function:steps(11,end)}24%{transform:translateX(-232px)}100%{transform:translateX(-232px)}}@keyframes cur0{0%{opacity:1;transform:translateX(0);animation-timing-function:steps(11,end)}9%{opacity:1;transform:translateX(220px)}21%{opacity:1;transform:translateX(220px);animation-timing-function:steps(11,end)}24%{opacity:1;transform:translateX(0)}24.01%{opacity:0;transform:translateX(0)}100%{opacity:0;transform:translateX(0)}}.c0{animation:clip0 20s linear infinite}.k0{animation:cur0 20s linear infinite}@keyframes clip1{0%{transform:translateX(-192px)}25%{transform:translateX(-192px);animation-timing-function:steps(9,end)}34%{transform:translateX(0)}46%{transform:translateX(0);animation-timing-function:steps(9,end)}49%{transform:translateX(-192px)}100%{transform:translateX(-192px)}}@keyframes cur1{0%{opacity:0;transform:translateX(0)}24.99%{opacity:0;transform:translateX(0)}25%{opacity:1;transform:translateX(0);animation-timing-function:steps(9,end)}34%{opacity:1;transform:translateX(180px)}46%{opacity:1;transform:translateX(180px);animation-timing-function:steps(9,end)}49%{opacity:1;transform:translateX(0)}49.01%{opacity:0;transform:translateX(0)}100%{opacity:0;transform:translateX(0)}}.c1{animation:clip1 20s linear infinite}.k1{animation:cur1 20s linear infinite}@keyframes clip2{0%{transform:translateX(-352px)}50%{transform:translateX(-352px);animation-timing-function:steps(17,end)}59%{transform:translateX(0)}71%{transform:translateX(0);animation-timing-function:steps(17,end)}74%{transform:translateX(-352px)}100%{transform:translateX(-352px)}}@keyframes cur2{0%{opacity:0;transform:translateX(0)}49.99%{opacity:0;transform:translateX(0)}50%{opacity:1;transform:translateX(0);animation-timing-function:steps(17,end)}59%{opacity:1;transform:translateX(340px)}71%{opacity:1;transform:translateX(340px);animation-timing-function:steps(17,end)}74%{opacity:1;transform:translateX(0)}74.01%{opacity:0;transform:translateX(0)}100%{opacity:0;transform:translateX(0)}}.c2{animation:clip2 20s linear infinite}.k2{animation:cur2 20s linear infinite}@keyframes clip3{0%{transform:translateX(-272px)}75%{transform:translateX(-272px);animation-timing-function:steps(13,end)}84%{transform:translateX(0)}96%{transform:translateX(0);animation-timing-function:steps(13,end)}99%{transform:translateX(-272px)}100%{transform:translateX(-272px)}}@keyframes cur3{0%{opacity:0;transform:translateX(0)}74.99%{opacity:0;transform:translateX(0)}75%{opacity:1;transform:translateX(0);animation-timing-function:steps(13,end)}84%{opacity:1;transform:translateX(260px)}96%{opacity:1;transform:translateX(260px);animation-timing-function:steps(13,end)}99%{opacity:1;transform:translateX(0)}99.01%{opacity:0;transform:translateX(0)}100%{opacity:0;transform:translateX(0)}}.c3{animation:clip3 20s linear infinite}.k3{animation:cur3 20s linear infinite}</style>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+<g fill="#ffffff" fill-opacity="0.1" class="mono" font-weight="700">
+<g class="float1"><text x="760" y="140" font-size="150">&lt;/&gt;</text></g>
+<g class="float2"><text x="960" y="250" font-size="110">{ }</text></g>
+<g class="float1"><text x="1010" y="95" font-size="64">=&gt;</text></g>
+<text x="720" y="270" font-size="40">0110</text>
+</g>
+<g class="float2" fill="#2dd4bf" fill-opacity="0.35"><circle cx="1090" cy="170" r="46"/><circle cx="880" cy="60" r="18"/></g>
+<g class="float1" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="3"><circle cx="1010" cy="230" r="26"/><rect x="800" y="190" width="44" height="44" rx="10" transform="rotate(18 822 212)"/></g>
+<text x="70" y="118" font-size="76" font-weight="800" fill="#ffffff" letter-spacing="1">Kashef</text>
+<text x="72" y="160" font-size="25" fill="#e0e7ff">Full-stack developer · Software engineering student · Sweden</text>
+<text class="mono" x="70" y="232" font-size="34" font-weight="700" fill="#c7d2fe">&gt;</text>
+<clipPath id="cp0"><rect class="c0" x="106" y="196" width="232" height="52"/></clipPath>
+<text class="mono" x="112" y="232" font-size="34" font-weight="600" fill="#5eead4" textLength="220" lengthAdjust="spacingAndGlyphs" clip-path="url(#cp0)">React &amp; Vue</text>
+<g class="k0"><rect class="caret" x="116" y="200" width="4" height="40" rx="1" fill="#5eead4"/></g><clipPath id="cp1"><rect class="c1" x="106" y="196" width="192" height="52"/></clipPath>
+<text class="mono" x="112" y="232" font-size="34" font-weight="600" fill="#5eead4" textLength="180" lengthAdjust="spacingAndGlyphs" clip-path="url(#cp1)">.NET &amp; C#</text>
+<g class="k1"><rect class="caret" x="116" y="200" width="4" height="40" rx="1" fill="#5eead4"/></g><clipPath id="cp2"><rect class="c2" x="106" y="196" width="352" height="52"/></clipPath>
+<text class="mono" x="112" y="232" font-size="34" font-weight="600" fill="#5eead4" textLength="340" lengthAdjust="spacingAndGlyphs" clip-path="url(#cp2)">Node.js &amp; MongoDB</text>
+<g class="k2"><rect class="caret" x="116" y="200" width="4" height="40" rx="1" fill="#5eead4"/></g><clipPath id="cp3"><rect class="c3" x="106" y="196" width="272" height="52"/></clipPath>
+<text class="mono" x="112" y="232" font-size="34" font-weight="600" fill="#5eead4" textLength="260" lengthAdjust="spacingAndGlyphs" clip-path="url(#cp3)">Python &amp; Java</text>
+<g class="k3"><rect class="caret" x="116" y="200" width="4" height="40" rx="1" fill="#5eead4"/></g>
+</svg>

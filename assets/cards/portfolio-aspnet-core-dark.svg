@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150" role="img" aria-label="Portfolio ASP.NET Core: Portfolio site with a login for the owner">
+<title>Portfolio ASP.NET Core</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}.card{transition:none}</style>
+<rect x="0.5" y="0.5" width="399" height="149" rx="12" fill="#161b22" stroke="#30363d"/>
+<rect x="0.5" y="14" width="5" height="122" rx="2.5" fill="#68217a"/>
+<text x="24" y="40" font-size="20" font-weight="700" fill="#f0f6fc">Portfolio ASP.NET Core</text>
+<text x="24" y="64" font-size="13.5" fill="#a8b3c0">Portfolio site with a login for the owner</text>
+<g><rect x="24" y="92" width="35" height="22" rx="11" fill="#68217a" stroke="#ffffff" stroke-opacity="0.12"/><text x="41.5" y="107" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">C#</text></g><g><rect x="67" y="92" width="101" height="22" rx="11" fill="#512bd4" stroke="#ffffff" stroke-opacity="0.12"/><text x="117.5" y="107" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">ASP.NET Core</text></g><g><rect x="176" y="92" width="68" height="22" rx="11" fill="#4338ca" stroke="#ffffff" stroke-opacity="0.12"/><text x="210" y="107" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">EF Core</text></g><g><rect x="252" y="92" width="62" height="22" rx="11" fill="#0b6fb0" stroke="#ffffff" stroke-opacity="0.12"/><text x="283" y="107" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">SQLite</text></g>
+</svg>

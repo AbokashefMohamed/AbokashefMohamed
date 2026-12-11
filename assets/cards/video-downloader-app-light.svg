@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150" role="img" aria-label="Video Downloader: Download video, audio and subtitles">
+<title>Video Downloader</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}.card{transition:none}</style>
+<rect x="0.5" y="0.5" width="399" height="149" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="0.5" y="14" width="5" height="122" rx="2.5" fill="#61dafb"/>
+<text x="24" y="40" font-size="20" font-weight="700" fill="#1f2328">Video Downloader</text>
+<text x="24" y="64" font-size="13.5" fill="#4b5563">Download video, audio and subtitles</text>
+<g><rect x="24" y="92" width="55" height="22" rx="11" fill="#61dafb" stroke="#000000" stroke-opacity="0.12"/><text x="51.5" y="107" font-size="11" font-weight="700" fill="#0b2b3a" text-anchor="middle">React</text></g><g><rect x="87" y="92" width="68" height="22" rx="11" fill="#2f7a2e" stroke="#000000" stroke-opacity="0.12"/><text x="121" y="107" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">Node.js</text></g><g><rect x="163" y="92" width="68" height="22" rx="11" fill="#0e7f3c" stroke="#000000" stroke-opacity="0.12"/><text x="197" y="107" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">MongoDB</text></g><g><rect x="239" y="92" width="62" height="22" rx="11" fill="#c62f2f" stroke="#000000" stroke-opacity="0.12"/><text x="270" y="107" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">yt-dlp</text></g>
+</svg>
